@@ -1,4 +1,4 @@
-### Hi, I'm a Full Stack Django Developer 👋
+### Hi, I'm a Django Developer 👋
 
 I have recently completed an intensive Full-Stack Web Development course, and I am eager to start my career as a software developer and build useful web applications.
 During my training, I gained strong, hands-on skills in both backend and frontend development. On the backend, I work with Python, Django, and Django REST Framework (DRF) to build secure REST APIs and handle database operations (CRUD) using PostgreSQL and MySQL. On the frontend, I use JavaScript, React, and Tailwind CSS to create clean, responsive user interfaces. I also apply Object-Oriented Programming (OOP) principles to keep my code organized and easy to maintain.
